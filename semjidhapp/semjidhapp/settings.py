@@ -145,7 +145,7 @@ EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True
 EMAIL_USE_SSL = False
-EMAIL_HOST_USER = 'viagens.semjidh@gmail.com'
-EMAIL_HOST_PASSWORD = 'vsca gouk uwwg dtrl'
+EMAIL_HOST_USER = env('EMAIL_HOST_USER', default='viagens.semjidh@gmail.com')
+EMAIL_HOST_PASSWORD = env('EMAIL_HOST_PASSWORD', default='')
 
 DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
