@@ -1,0 +1,3 @@
+# Arquivos gerados pelo collectstatic (admin do Django e libs de terceiros).
+# Não contam nas estatísticas de linguagem do GitHub.
+semjidhapp/staticfiles/** linguist-vendored
